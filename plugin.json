@@ -1,6 +1,6 @@
 {
   "name": "ai-meme-generator",
-  "displayName": "AI Meme Generator - Tạo ảnh hài theo chủ đề đang thịnh hành",
+  "displayName": "AI Meme Generator - Create trending brand-safe memes and captions | Tạo ảnh hài theo chủ đề đang thịnh hành",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-meme-generator",
   "homepage": "https://github.com/vbc-official/ai-meme-generator",
-  "description": "Tạo ảnh hài theo chủ đề đang thịnh hành. Dành cho Quản trị viên fanpage.",
+  "description": "Create trending brand-safe memes and captions. Tạo ảnh hài theo chủ đề đang thịnh hành. Target: Fanpage Admins / Quản trị viên fanpage.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần lên ý tưởng và tạo nội dung meme bắt trend cho fanpage Facebook, Threads, Instagram hoặc TikTok (dạng ảnh đơn/carousel)",

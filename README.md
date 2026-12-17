@@ -1,47 +1,48 @@
 # AI Meme Generator
 
-> **Tạo ảnh hài theo chủ đề đang thịnh hành.** - Dành cho **Quản trị viên fanpage** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Marketing, Writing`
+> **EN:** Create trending brand-safe memes and captions | **VI:** Tạo ảnh hài theo chủ đề đang thịnh hành
+> **Target Users / Đối tượng:** Fanpage Admins / Quản trị viên fanpage | **Group:** Dễ lan truyền | **Categories:** `Trending, Marketing, Writing`
 
-Tạo ảnh hài theo chủ đề đang thịnh hành.
+Create trending brand-safe memes and captions. Tạo ảnh hài theo chủ đề đang thịnh hành.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Cần lên ý tưởng và tạo nội dung meme bắt trend cho fanpage Facebook, Threads, Instagram hoặc TikTok (dạng ảnh đơn/carousel).
 - Muốn "trendjacking" (lồng ghép sản phẩm/dịch vụ vào chủ đề hot) một cách tự nhiên, duyên dáng, không bị gượng ép quảng cáo.
 - Cần thiết kế bố cục chữ trên ảnh meme (Top/Bottom Impact, khung thoại 2-panel, biểu đồ hài) sao cho người dùng lướt 1,5 giây là hiểu ngay punchline.
 - Cần kiểm tra ranh giới an toàn nội dung (tránh đụng chạm vùng miền, ngoại hình, tôn giáo, chính trị hoặc bản quyền hình ảnh người thật).
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Bảng chọn Format Meme theo mục tiêu tương tác Fanpage
 2. Nguyên tắc không làm (Guardrails)
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-meme-generator/SKILL.md](./skills/ai-meme-generator/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-meme-generator/references/templates.md](./skills/ai-meme-generator/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-meme-generator/SKILL.md](./skills/ai-meme-generator/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-meme-generator/references/templates.md](./skills/ai-meme-generator/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-meme-generator.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-meme-generator/` vào:
+### Antigravity (Plugin)
+Copy `ai-meme-generator/` into your plugins directory / Chép thư mục `ai-meme-generator/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-meme-generator\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-meme-generator/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-meme-generator/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-meme-generator/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

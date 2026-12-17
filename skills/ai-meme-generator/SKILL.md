@@ -13,6 +13,8 @@ metadata:
 
 # AI Meme Generator - Sáng tạo ảnh hài bắt trend cho Fanpage
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp quản trị viên fanpage (Admin) chuyển hóa chủ đề đang thịnh hành, insight khách hàng hoặc tình huống đời thường thành ảnh meme có tỷ lệ tương tác cao (share/tag bạn bè), vừa đúng nhịp hài hước của cộng đồng Việt Nam vừa đảm bảo **an toàn thương hiệu (brand safety)**.
 
 ## Khi nào kích hoạt (When to Use)
