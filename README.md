@@ -1,6 +1,6 @@
-# AI Meme Generator (`AI-41`)
+# AI Meme Generator
 
-> **Tạo ảnh hài theo chủ đề đang thịnh hành.** — Dành cho **Quản trị viên fanpage** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Marketing, Writing`
+> **Tạo ảnh hài theo chủ đề đang thịnh hành.** - Dành cho **Quản trị viên fanpage** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Marketing, Writing`
 
 Tạo ảnh hài theo chủ đề đang thịnh hành.
 
@@ -15,16 +15,13 @@ Tạo ảnh hài theo chủ đề đang thịnh hành.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Bắt Insight & Chọn Trend (Trend & Insight Mining):**
-2. **Chọn Format & Visual Gag (Format & Visual Pairing):**
-3. **Viết Caption & Căn nhịp Punchline (Pacing & Copywriting):**
-4. **Thiết kế Typography & Bố cục (Visual & Typography Specs):**
-5. **Kiểm duyệt An toàn Thương hiệu (Brand Safety & Anti-Offense Gate):**
+1. Bảng chọn Format Meme theo mục tiêu tương tác Fanpage
+2. Nguyên tắc không làm (Guardrails)
 
 ## Tài liệu bên trong
 
-- [skills/ai-meme-generator/SKILL.md](./skills/ai-meme-generator/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-meme-generator/references/templates.md](./skills/ai-meme-generator/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-meme-generator/SKILL.md](./skills/ai-meme-generator/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-meme-generator/references/templates.md](./skills/ai-meme-generator/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +43,5 @@ Chép thư mục `skills/ai-meme-generator/` vào thư mục skills tương ứn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Meme Generator
+# Templates & Worked Example - AI Meme Generator
 
 Tài liệu gồm 2 mẫu chuẩn (copy-ready) cho quản trị viên fanpage và 1 ví dụ thực tế tiếng Việt.
 
@@ -9,7 +9,7 @@ Tài liệu gồm 2 mẫu chuẩn (copy-ready) cho quản trị viên fanpage v�
 ```markdown
 ### MEME BRIEF CHO FANPAGE
 - **Chủ đề / Trend:** [VD: Lương về đầu tháng vs cuối tháng]
-- **Tệp người xem:** [VD: Dân văn phòng 22–32 tuổi]
+- **Tệp người xem:** [VD: Dân văn phòng 22-32 tuổi]
 - **Mức độ gắn thương hiệu:** [0% thuần giải trí / 15% cài nhẹ]
 
 | Concept | Format | Top Text / Panel 1 | Bottom Text / Panel 2 | Mục tiêu tương tác |
@@ -18,7 +18,7 @@ Tài liệu gồm 2 mẫu chuẩn (copy-ready) cho quản trị viên fanpage v�
 | #2 | 2-Panel So sánh | [Kỳ vọng] | [Thực tế phũ phàng] | Share về tường |
 | #3 | Tình huống tự trào | [Câu nói quen thuộc] | [Biểu cảm "xịt keo"] | Comment đồng cảm |
 
-- **Post Caption gợi ý:** "[Câu hỏi mở 1–2 dòng] 👇 Tag ngay đứa bạn thân vào đây!"
+- **Post Caption gợi ý:** "[Câu hỏi mở 1-2 dòng] 👇 Tag ngay đứa bạn thân vào đây!"
 ```
 
 ---
@@ -40,10 +40,10 @@ text, letters, watermark, logo, blurry, distorted face, extra fingers, cluttered
 
 ## Ví Dụ Thực Tế (Worked Vietnamese Example)
 
-**Tình huống:** Admin fanpage của một **thương hiệu cà phê sữa đóng chai** muốn làm meme bắt trend ngày thứ Hai đầu tuần cho tệp **dân văn phòng (22–30 tuổi)**, yêu cầu hài hước tự nhiên, không sặc mùi quảng cáo, đảm bảo an toàn thương hiệu.
+**Tình huống:** Admin fanpage của một **thương hiệu cà phê sữa đóng chai** muốn làm meme bắt trend ngày thứ Hai đầu tuần cho tệp **dân văn phòng (22-30 tuổi)**, yêu cầu hài hước tự nhiên, không sặc mùi quảng cáo, đảm bảo an toàn thương hiệu.
 
 ### 1. Lựa chọn Concept & Text Overlay
-- **Format:** 2-Panel Dọc (`4:5`, `1080 × 1350 px`) — *“Tâm trạng trước và sau ngụm cà phê sáng thứ Hai”*.
+- **Format:** 2-Panel Dọc (`4:5`, `1080 × 1350 px`) - *“Tâm trạng trước và sau ngụm cà phê sáng thứ Hai”*.
 - **Panel Trên (Trạng thái "Sập nguồn"):**
   - *Hình ảnh:* Chú mèo mướp mặc áo sơ mi trắng, thắt cà vạt lệch, mắt thâm quầng nhìn trân trối vào màn hình máy tính, đầu gục xuống bàn.
   - *Text (Montserrat ExtraBold, trắng viền đen):* `"8:00 sáng thứ Hai khi chưa nạp caffein"`
