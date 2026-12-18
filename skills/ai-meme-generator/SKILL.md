@@ -1,7 +1,7 @@
 ---
 name: ai-meme-generator
 description: >-
-  Use when applying AI Meme Generator: Tạo ảnh hài hước, bắt trend lan truyền cho quản trị viên fanpage: chọn format meme Việt Nam (Gen Z, dân văn phòng, trendjacking an toàn), tối ưu nhịp đọc caption trên/dưới, ghép visual gag và kiểm soát an toàn thương hiệu.
+  Use when you need to create trending brand-safe memes and captions | Kích hoạt khi cần tạo ảnh hài theo chủ đề đang thịnh hành.
 ---
 
 # AI Meme Generator - Sáng tạo ảnh hài bắt trend cho Fanpage

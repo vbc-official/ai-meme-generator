@@ -52,6 +52,14 @@ Copy `skills/ai-meme-generator/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Muốn "trendjacking" (lồng ghép sản phẩm/dịch vụ vào chủ đề hot) một cách tự nhiên, duyên dáng, không bị gượng ép quảng cáo"*
 - *"Cần thiết kế bố cục chữ trên ảnh meme (Top/Bottom Impact, khung thoại 2-panel, biểu đồ hài) sao cho người dùng lướt 1,5 giây là hiểu ngay punchline"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create trending brand-safe memes and captions
+- **Target Audience:** Fanpage Admins
+- **Operating Manual:** See [skills/ai-meme-generator/SKILL.md](./skills/ai-meme-generator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-meme-generator to create trending brand-safe memes and captions."*
+
 ---
 
 ## License / Giấy phép

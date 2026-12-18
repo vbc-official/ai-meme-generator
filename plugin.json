@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-meme-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create trending brand-safe memes and captions. Tạo ảnh hài theo chủ đề đang thịnh hành. Target: Fanpage Admins / Quản trị viên fanpage.",
+  "description": "Create trending brand-safe memes and captions | Tạo ảnh hài theo chủ đề đang thịnh hành",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần lên ý tưởng và tạo nội dung meme bắt trend cho fanpage Facebook, Threads, Instagram hoặc TikTok (dạng ảnh đơn/carousel)",
