@@ -1,14 +1,7 @@
 ---
 name: ai-meme-generator
-description: "Tạo ảnh hài hước, bắt trend lan truyền cho quản trị viên fanpage: chọn format meme Việt Nam (Gen Z, dân văn phòng, trendjacking an toàn), tối ưu nhịp đọc caption trên/dưới, ghép visual gag và kiểm soát an toàn thương hiệu."
-metadata:
-  code: "AI-41"
-  title: "AI Meme Generator"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Quản trị viên fanpage"
-  menu_categories: ["Trending", "Marketing", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Meme Generator: Tạo ảnh hài hước, bắt trend lan truyền cho quản trị viên fanpage: chọn format meme Việt Nam (Gen Z, dân văn phòng, trendjacking an toàn), tối ưu nhịp đọc caption trên/dưới, ghép visual gag và kiểm soát an toàn thương hiệu.
 ---
 
 # AI Meme Generator - Sáng tạo ảnh hài bắt trend cho Fanpage
